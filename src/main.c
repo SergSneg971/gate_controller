@@ -76,13 +76,22 @@ ZB_ZCL_DECLARE_BASIC_ATTRIB_LIST_EXT(basic_attr_list,
 
 ZB_ZCL_DECLARE_IDENTIFY_ATTRIB_LIST(identify_attr_list, &dev_identify_attr.identify_time);
 
-ZB_ZCL_DECLARE_ON_OFF_ATTRIB_LIST_EXT(on_off_attr_list_1,
-    &relay1_on_off_attr.on_off, &relay1_on_off_attr.global_scene_ctrl,
-    &relay1_on_off_attr.on_time, &relay1_on_off_attr.off_wait_time, &relay1_on_off_attr.start_up_on_off);
+ZB_ZCL_START_DECLARE_ATTRIB_LIST(on_off_attr_list_1)
+ZB_ZCL_SET_ATTR_DESC(ZB_ZCL_ATTR_ON_OFF_ON_OFF_ID, (&relay1_on_off_attr.on_off))
+ZB_ZCL_SET_ATTR_DESC(ZB_ZCL_ATTR_ON_OFF_GLOBAL_SCENE_CONTROL, (&relay1_on_off_attr.global_scene_ctrl))
+ZB_ZCL_SET_ATTR_DESC(ZB_ZCL_ATTR_ON_OFF_ON_TIME, (&relay1_on_off_attr.on_time))
+ZB_ZCL_SET_ATTR_DESC(ZB_ZCL_ATTR_ON_OFF_OFF_WAIT_TIME, (&relay1_on_off_attr.off_wait_time))
+ZB_ZCL_SET_ATTR_DESC(ZB_ZCL_ATTR_ON_OFF_START_UP_ON_OFF, (&relay1_on_off_attr.start_up_on_off))
+ZB_ZCL_FINISH_DECLARE_ATTRIB_LIST;
 
-ZB_ZCL_DECLARE_ON_OFF_ATTRIB_LIST_EXT(on_off_attr_list_2,
-    &relay2_on_off_attr.on_off, &relay2_on_off_attr.global_scene_ctrl,
-    &relay2_on_off_attr.on_time, &relay2_on_off_attr.off_wait_time, &relay2_on_off_attr.start_up_on_off);
+ZB_ZCL_START_DECLARE_ATTRIB_LIST(on_off_attr_list_2)
+ZB_ZCL_SET_ATTR_DESC(ZB_ZCL_ATTR_ON_OFF_ON_OFF_ID, (&relay2_on_off_attr.on_off))
+ZB_ZCL_SET_ATTR_DESC(ZB_ZCL_ATTR_ON_OFF_GLOBAL_SCENE_CONTROL, (&relay2_on_off_attr.global_scene_ctrl))
+ZB_ZCL_SET_ATTR_DESC(ZB_ZCL_ATTR_ON_OFF_ON_TIME, (&relay2_on_off_attr.on_time))
+ZB_ZCL_SET_ATTR_DESC(ZB_ZCL_ATTR_ON_OFF_OFF_WAIT_TIME, (&relay2_on_off_attr.off_wait_time))
+ZB_ZCL_SET_ATTR_DESC(ZB_ZCL_ATTR_ON_OFF_START_UP_ON_OFF, (&relay2_on_off_attr.start_up_on_off))
+ZB_ZCL_FINISH_DECLARE_ATTRIB_LIST;
+
 
 ZB_ZCL_DECLARE_BINARY_INPUT_ATTRIB_LIST(bi_attr_list,
     &reed_bi_attr.out_of_service, &reed_bi_attr.present_value, &reed_bi_attr.status_flags);
