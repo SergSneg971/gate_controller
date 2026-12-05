@@ -22,7 +22,7 @@ LOG_MODULE_REGISTER(app, LOG_LEVEL_INF);
 #define INIT_BASIC_POWER_SOURCE      ZB_ZCL_BASIC_POWER_SOURCE_DC_SOURCE
 
 static const struct gpio_dt_spec led_spec = GPIO_DT_SPEC_GET(DT_ALIAS(led0), gpios);
-static const struct gpio_dt_spec vcc_spec = GPIO_DT_SPEC_GET(DT_NODELABEL(ext_vcc), gpios);
+
 static const struct gpio_dt_spec btn_spec = GPIO_DT_SPEC_GET(DT_ALIAS(sw0), gpios);
 static const struct gpio_dt_spec relay1_spec = GPIO_DT_SPEC_GET(DT_ALIAS(relay_full), gpios);
 static const struct gpio_dt_spec relay2_spec = GPIO_DT_SPEC_GET(DT_ALIAS(relay_wicket), gpios);
